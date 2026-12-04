@@ -2,7 +2,7 @@
 
 A JavaScript form validation project that checks user input and shows registered users as cards. This was built for a JavaScript assignment: the HTML and CSS were provided, and the task was to write the JavaScript.
 
-**Live Demo:** [add your link here]
+**Live Demo:** [https://registrationform.vercel.app/]
 
 ## Features
 
